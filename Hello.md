@@ -1,0 +1,2 @@
+Hello, actually I am asking you for help in writing a Discord bot. I am looking for a function to assign a role temporarily, namely to swap the role after clicking on another emoticon and getting rid of the previous one. with just one emoticon.
+ Thank you very much in advance
